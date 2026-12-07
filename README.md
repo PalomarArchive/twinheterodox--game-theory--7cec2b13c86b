@@ -1,4 +1,8 @@
-# Bounds on Nash equilibria in five-player binary games
+# Game theory
+
+Project-owned material is available under the [Apache License, Version 2.0](LICENSE). Earlier license grants and third-party notices continue to apply.
+
+## Bounds on Nash equilibria in five-player binary games
 
 **twinheterodox**<br>
 Prepared with Codex
