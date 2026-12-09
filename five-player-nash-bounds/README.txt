@@ -17,6 +17,7 @@ Read the paper
   paper/five-player-nash-bounds.tex       Editable LaTeX manuscript
   paper/build-record.json                 Compiler and page count
   checks/README.txt                       Verification commands and expected counts
+  lean/README.md                          Lean supplement and build instructions
   sources/references.txt                  Prior results and source versions
   review/verification.txt                 Scope of the mathematical and reader reviews
 

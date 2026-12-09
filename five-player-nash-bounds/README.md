@@ -11,6 +11,8 @@ The certificate gives 191 distinct regular equilibria for the exhibited game. It
 
 [Build and verification instructions](README.txt) · [Certificate guide and expected counts](checks/README.txt) · [Independent comparison checker](review/check_comparison_totals.py) · [Audit scope](review/verification.txt)
 
+The Lean supplement proves all three theorems from the real payoff tables and best-response conditions, including both bounds on the five-player maximum. [Formalization and build instructions](lean/README.md)
+
 ## License
 
 Project-owned material in this repository, including the corresponding files in earlier public versions and downloads, is available under the [Apache License, Version 2.0](LICENSE). Third-party material retains its own terms. Existing license grants continue to apply.
